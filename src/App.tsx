@@ -4,7 +4,7 @@ import { Suspense, useState } from "react";
 import mockData, { type MockDataType } from "./mock/mockData";
 import getRoutesDefinition from "./routes/routes";
 import { Context1 } from "./context/Context1";
-import useLike from "./hooks/uselike";
+import useLike from "./hooks/useLike";
 import useFetch from "./hooks/useFetch";
 function App() {
   const [shoes, setShoes] = useState<MockDataType[]>(mockData);
